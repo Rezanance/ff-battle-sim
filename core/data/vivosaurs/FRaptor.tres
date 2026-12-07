@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://ver4xa1m4i6" path="res://client/assets/vivosaurs/FRaptor/sprite.png" id="4_r6u6h"]
 
 [resource]
+resource_name = "FRaptor"
 script = ExtResource("1_rnxpn")
+name = "FRaptor"
 medal = ExtResource("1_hh4vh")
 sprite = ExtResource("4_r6u6h")
 element = 3

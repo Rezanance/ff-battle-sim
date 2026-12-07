@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://behubnxoxfktc" path="res://client/assets/vivosaurs/Guhweep/sprite.png" id="4_apx0g"]
 
 [resource]
+resource_name = "Guhweep"
 script = ExtResource("1_ipdoc")
 name = "Guhweep"
 medal = ExtResource("1_r5fjn")

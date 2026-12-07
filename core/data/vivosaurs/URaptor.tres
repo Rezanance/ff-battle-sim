@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://buftbs2j8pup4" path="res://client/assets/vivosaurs/URaptor/sprite.png" id="4_qxcct"]
 
 [resource]
+resource_name = "URaptor"
 script = ExtResource("1_o3y5f")
 name = "U-Raptor"
 medal = ExtResource("1_r50yg")

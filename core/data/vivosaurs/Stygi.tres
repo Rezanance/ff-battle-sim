@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b58d4fxxttxwd" path="res://client/assets/vivosaurs/Stygi/sprite.png" id="4_p5ct3"]
 
 [resource]
+resource_name = "Stygi"
 script = ExtResource("1_6brvq")
 name = "Stygi"
 medal = ExtResource("1_q8uce")

@@ -19,9 +19,9 @@ func _ready() -> void:
 		var medal_container: Node = team_preview.get_node("FormationBackground/MedalContainer")
 		
 		for i: int in range(Team.TEAM_SLOTS):
-			var vivosaur_slot: VivosaurInfo = team.slots[i]
+			var vivosaur_slot: VivosaurInfo = VivosaurInfo.load(team.slots[i])
 			if vivosaur_slot != null:
-				medal_container.get_child(i).texture =  UIUtils.load_medal_texture(vivosaur_slot.id)
+				medal_container.get_child(i).texture = UIUtils.load_medal_texture(vivosaur_slot.id)
 		
 		var delete_btn: Delete = team_preview.get_node("Delete")
 		delete_btn.pressed.connect(_on_delete_pressed.bind(team_uuid, team_preview))
@@ -39,6 +39,3 @@ func _on_delete_pressed(team_uuid: String, team_name: String, team_preview: Node
 		team_preview.queue_free()
 		return
 	status_notification_component.push(status)
-	
-	
-	

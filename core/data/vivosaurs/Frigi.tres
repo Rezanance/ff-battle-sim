@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://53ip3ahaxpsq" path="res://client/assets/vivosaurs/Frigi/sprite.png" id="4_ovpdi"]
 
 [resource]
+resource_name = "Frigi"
 script = ExtResource("1_hm5ho")
 name = "Frigi"
 medal = ExtResource("1_0g2do")

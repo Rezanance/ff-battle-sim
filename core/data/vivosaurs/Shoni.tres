@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cyfbmqen0sqc0" path="res://client/assets/vivosaurs/Shoni/sprite.png" id="4_e8g8c"]
 
 [resource]
+resource_name = "Shoni"
 script = ExtResource("1_eqtv8")
 name = "Shoni"
 medal = ExtResource("1_ojmpt")

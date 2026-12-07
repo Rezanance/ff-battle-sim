@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://34n8w86tpscd" path="res://client/assets/vivosaurs/Giganto/sprite.png" id="4_7qccx"]
 
 [resource]
+resource_name = "Giganto"
 script = ExtResource("1_jev55")
+name = "Giganto"
 medal = ExtResource("1_maq6u")
 sprite = ExtResource("4_7qccx")
 team_skill_groups = Array[int]([1, 10])

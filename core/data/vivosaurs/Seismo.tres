@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dni3usq2hoea7" path="res://client/assets/vivosaurs/Seismo/sprite.png" id="4_5dndj"]
 
 [resource]
+resource_name = "Seismo"
 script = ExtResource("1_htx5y")
 name = "Seismo"
 medal = ExtResource("1_2yfbb")

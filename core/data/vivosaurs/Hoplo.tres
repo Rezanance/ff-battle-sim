@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cen20x1tn45gq" path="res://client/assets/vivosaurs/Hoplo/sprite.png" id="4_1vqld"]
 
 [resource]
+resource_name = "Hoplo"
 script = ExtResource("1_o2gt7")
 name = "Hoplo"
 medal = ExtResource("1_yl5wc")

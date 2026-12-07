@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://3rw2kepo0xnw" path="res://client/assets/vivosaurs/Plesio/sprite.png" id="4_6dhy2"]
 
 [resource]
+resource_name = "Plesio"
 script = ExtResource("1_y2dq8")
 name = "Plesio"
 medal = ExtResource("1_vv1pq")

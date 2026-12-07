@@ -10,6 +10,7 @@ load_path = "res://.godot/imported/reviver_002.bin_1.png-f00c59f2fc4f8c1da295202
 
 [resource]
 script = ExtResource("1_1tsqo")
+name = "Daspleto"
 medal = SubResource("CompressedTexture2D_0afns")
 sprite = ExtResource("4_trvfr")
 element = 3

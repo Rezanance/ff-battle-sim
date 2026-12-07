@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://7pa0pqltivhr" path="res://client/assets/vivosaurs/Nasaur/sprite.png" id="4_jb2q1"]
 
 [resource]
+resource_name = "Nasaur"
 script = ExtResource("1_prs3l")
 name = "Nasaur"
 medal = ExtResource("1_v2l75")

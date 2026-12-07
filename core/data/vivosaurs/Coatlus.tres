@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c0qj8odb0g2e1" path="res://client/assets/vivosaurs/Coatlus/sprite.png" id="4_d25ln"]
 
 [resource]
+resource_name = "Coatlus"
 script = ExtResource("1_6qxog")
 name = "Coatlus"
 medal = ExtResource("1_agtjy")

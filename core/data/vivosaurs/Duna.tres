@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://gag18k48gjlc" path="res://client/assets/vivosaurs/Duna/sprite.png" id="4_loe5p"]
 
 [resource]
+resource_name = "Duna"
 script = ExtResource("1_2fq2g")
 name = "Duna"
 medal = ExtResource("1_kof2r")

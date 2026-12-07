@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bc15n3eufx2pn" path="res://client/assets/vivosaurs/Anato/sprite.png" id="4_cck48"]
 
 [resource]
+resource_name = "Anato"
 script = ExtResource("1_10fqf")
 name = "Anato"
 medal = ExtResource("1_ceibq")

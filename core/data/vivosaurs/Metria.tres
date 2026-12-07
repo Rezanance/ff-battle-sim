@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://7h5vykswfyuj" path="res://client/assets/vivosaurs/Metria/sprite.png" id="4_c6au6"]
 
 [resource]
+resource_name = "Metria"
 script = ExtResource("1_b65q3")
+name = "Metria"
 medal = ExtResource("1_2fu27")
 sprite = ExtResource("4_c6au6")
 element = 2

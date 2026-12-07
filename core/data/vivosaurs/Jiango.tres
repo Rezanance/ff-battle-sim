@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dvrjdg8nqun3p" path="res://client/assets/vivosaurs/Jiango/sprite.png" id="4_rdfbg"]
 
 [resource]
+resource_name = "Jiango"
 script = ExtResource("1_xpkt6")
 name = "Jiango"
 medal = ExtResource("1_opgo2")

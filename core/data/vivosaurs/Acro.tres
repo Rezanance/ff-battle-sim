@@ -7,7 +7,9 @@
 [ext_resource type="Script" uid="uid://nubhjw6614kq" path="res://core/data/StatusResource.gd" id="3_eg0vq"]
 
 [resource]
+resource_name = "Acro"
 script = ExtResource("1_h3nny")
+name = "Acro"
 medal = ExtResource("1_eg0vq")
 sprite = ExtResource("3_81r7a")
 element = 3

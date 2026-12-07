@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dsdsmc4ibdq42" path="res://client/assets/vivosaurs/Igno/sprite.png" id="4_57psu"]
 
 [resource]
+resource_name = "IgnoOP"
 script = ExtResource("1_7x0pg")
 name = "Igno OP"
 medal = ExtResource("1_6301w")

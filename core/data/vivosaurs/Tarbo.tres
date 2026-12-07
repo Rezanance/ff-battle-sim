@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://be1sidl1ddhas" path="res://client/assets/vivosaurs/Tarbo/sprite.png" id="4_r0awd"]
 
 [resource]
+resource_name = "Tarbo"
 script = ExtResource("1_hvh07")
 medal = ExtResource("1_5lefa")
 sprite = ExtResource("4_r0awd")

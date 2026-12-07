@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://68uljwe6nfuf" path="res://client/assets/vivosaurs/Futabi/sprite.png" id="4_nbypf"]
 
 [resource]
+resource_name = "Futabi"
 script = ExtResource("1_3h83q")
 name = "Futabi"
 medal = ExtResource("1_eday3")

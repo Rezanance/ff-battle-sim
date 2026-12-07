@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dptul57bg0ijx" path="res://client/assets/vivosaurs/Jara/sprite.png" id="4_psjoj"]
 
 [resource]
+resource_name = "Jara"
 script = ExtResource("1_g62yn")
 name = "Jara"
 medal = ExtResource("1_hv0ml")

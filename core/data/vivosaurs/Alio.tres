@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://bgg3v5c51wgr" path="res://client/assets/vivosaurs/Alio/sprite.png" id="4_5dacq"]
 
 [resource]
+resource_name = "Alio"
 script = ExtResource("1_ahv2x")
+name = "Alio"
 medal = ExtResource("1_ha7aw")
 sprite = ExtResource("4_5dacq")
 element = 1

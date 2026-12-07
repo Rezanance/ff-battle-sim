@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dkj8ybv8yajcy" path="res://client/assets/vivosaurs/Pachy/sprite.png" id="4_tt7mm"]
 
 [resource]
+resource_name = "Pachy"
 script = ExtResource("1_kwagh")
 name = "Pachy"
 medal = ExtResource("1_n2yjp")

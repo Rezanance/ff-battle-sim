@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b86hwpjfcb7cu" path="res://client/assets/vivosaurs/Raptin/sprite.png" id="4_k4pwp"]
 
 [resource]
+resource_name = "Raptin"
 script = ExtResource("1_fnma1")
 name = "Raptin"
 medal = ExtResource("1_avjvv")

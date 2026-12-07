@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://nubhjw6614kq" path="res://core/data/StatusResource.gd" id="5_k815c"]
 
 [resource]
+resource_name = "Shanshan"
 script = ExtResource("2_xjnet")
 medal = ExtResource("1_clbv7")
 sprite = ExtResource("4_2rrnf")

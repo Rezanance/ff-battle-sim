@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://2ef8e4h51vb3" path="res://client/assets/vivosaurs/Brontoth/sprite.png" id="4_b1grm"]
 
 [resource]
+resource_name = "Brontoth"
 script = ExtResource("1_hk422")
 name = "Brontoth"
 medal = ExtResource("1_hp2ya")

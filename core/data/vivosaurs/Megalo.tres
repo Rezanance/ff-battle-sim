@@ -9,7 +9,9 @@
 load_path = "res://.godot/imported/reviver_012.bin_1.png-ded47d48c2bf0c9087a8378529c3c7c6.ctex"
 
 [resource]
+resource_name = "Megalo"
 script = ExtResource("1_8c1bm")
+name = "Megalo"
 medal = SubResource("CompressedTexture2D_ohlpu")
 sprite = ExtResource("3_ox8ro")
 element = 4

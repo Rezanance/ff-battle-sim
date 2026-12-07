@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://dedap16ousd22" path="res://client/assets/vivosaurs/Carchar/sprite.png" id="4_5a5j8"]
 
 [resource]
+resource_name = "Carchar"
 script = ExtResource("1_cb5d7")
+name = "Carchar"
 medal = ExtResource("1_17qhk")
 sprite = ExtResource("4_5a5j8")
 element = 3

@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bt1ajumurlapn" path="res://client/assets/vivosaurs/Squiro/sprite.png" id="4_67u8e"]
 
 [resource]
+resource_name = "Squiro"
 script = ExtResource("1_fyp7c")
 name = "Squiro"
 medal = ExtResource("1_db27p")

@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bkkwlpwwlfpu3" path="res://client/assets/vivosaurs/Pachrino/sprite.png" id="4_ui6hk"]
 
 [resource]
+resource_name = "Pachrino"
 script = ExtResource("1_yb5l1")
 name = "Pachrino"
 medal = ExtResource("1_wq5et")

@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://rcr8imor668p" path="res://client/assets/vivosaurs/Krona/sprite.png" id="4_rc0gw"]
 
 [resource]
+resource_name = "Krona"
 script = ExtResource("1_rx7ul")
 name = "Krona"
 medal = ExtResource("1_8bqe2")

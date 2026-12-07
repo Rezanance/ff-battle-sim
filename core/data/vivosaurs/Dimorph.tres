@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dr7wbp48u13iu" path="res://client/assets/vivosaurs/Dimorph/sprite.png" id="4_mqntv"]
 
 [resource]
+resource_name = "Dimorph"
 script = ExtResource("1_q0crc")
 name = "Dimorph"
 medal = ExtResource("1_7jkd6")

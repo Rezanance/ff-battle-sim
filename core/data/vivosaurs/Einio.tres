@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bfu4ytlvqt5gm" path="res://client/assets/vivosaurs/Einio/sprite.png" id="4_8a3qx"]
 
 [resource]
+resource_name = "Einio"
 script = ExtResource("1_5anyi")
 name = "Einio"
 medal = ExtResource("1_xftm7")

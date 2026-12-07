@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://3hdah0vs6v22" path="res://client/assets/vivosaurs/Cerato/sprite.png" id="4_wngp6"]
 
 [resource]
+resource_name = "Cerato"
 script = ExtResource("1_m1dob")
 name = "Cerato"
 medal = ExtResource("1_7mvm5")

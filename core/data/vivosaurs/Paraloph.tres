@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://d1gvrr5qgs1c1" path="res://client/assets/vivosaurs/Paraloph/sprite.png" id="4_u2vs3"]
 
 [resource]
+resource_name = "Paraloph"
 script = ExtResource("1_3mj4w")
 name = "Paraloph"
 medal = ExtResource("1_xtn3i")

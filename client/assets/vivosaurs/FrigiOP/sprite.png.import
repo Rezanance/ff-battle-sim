@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ch5vb13la8wl2"
-path="res://.godot/imported/medal.png-0662859fa09d05363486eca672f8ff44.ctex"
+uid="uid://bf8rief2mrtox"
+path="res://.godot/imported/sprite.png-c975c0fbf16256d3b6d6a8202c2d5a5d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://client/assets/vivosaurs/O-Raptor/medal.png"
-dest_files=["res://.godot/imported/medal.png-0662859fa09d05363486eca672f8ff44.ctex"]
+source_file="res://client/assets/vivosaurs/FrigiOP/sprite.png"
+dest_files=["res://.godot/imported/sprite.png-c975c0fbf16256d3b6d6a8202c2d5a5d.ctex"]
 
 [params]
 

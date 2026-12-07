@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://djj7dwkxpav8d" path="res://client/assets/vivosaurs/Amargo/sprite.png" id="4_7nku1"]
 
 [resource]
+resource_name = "Amargo"
 script = ExtResource("1_6jdi1")
 name = "Amargo"
 medal = ExtResource("1_1wfxe")

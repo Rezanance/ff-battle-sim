@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b057pyd7n1jo4" path="res://client/assets/vivosaurs/Tricera/sprite.png" id="4_p7w5x"]
 
 [resource]
+resource_name = "Tricera"
 script = ExtResource("1_j0nma")
 name = "Tricera"
 medal = ExtResource("1_4ccy8")

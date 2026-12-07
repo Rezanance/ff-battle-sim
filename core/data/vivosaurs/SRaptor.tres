@@ -7,7 +7,9 @@
 [ext_resource type="Script" uid="uid://nubhjw6614kq" path="res://core/data/StatusResource.gd" id="5_pqnmg"]
 
 [resource]
+resource_name = "SRaptor"
 script = ExtResource("2_knsbr")
+name = "SRaptor"
 medal = ExtResource("1_e5fw6")
 sprite = ExtResource("4_o2yvp")
 team_skill_groups = Array[int]([1, 10])

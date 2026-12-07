@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dol6dps0ogee6" path="res://client/assets/vivosaurs/Dynal/sprite.png" id="4_iarn0"]
 
 [resource]
+resource_name = "Dynal"
 script = ExtResource("1_llger")
 name = "Dynal"
 medal = ExtResource("1_ios3e")

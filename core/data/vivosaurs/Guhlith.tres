@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cxwujduvtdgg" path="res://client/assets/vivosaurs/Guhlith/sprite.png" id="4_52ta4"]
 
 [resource]
+resource_name = "Guhlith"
 script = ExtResource("1_i1vtj")
 name = "Guhlith"
 medal = ExtResource("1_w61i1")

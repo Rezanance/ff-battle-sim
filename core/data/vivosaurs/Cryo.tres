@@ -8,6 +8,7 @@
 
 [resource]
 script = ExtResource("1_2r8tr")
+name = "Cryo"
 medal = ExtResource("1_ns2cp")
 sprite = ExtResource("4_3t0sd")
 element = 1

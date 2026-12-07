@@ -2,7 +2,7 @@ extends Node
 class_name FileComponent
 
 enum File {TEAMS, PREFERENCES}
-const files : Dictionary[File, String]= {
+const files: Dictionary[File, String] = {
 	File.TEAMS: 'user://teams.cfg',
 	File.PREFERENCES: 'user://preferences.cfg',
 }
@@ -17,9 +17,9 @@ func _ready() -> void:
 	file_path = files[file]
 	var err: Error = config.load(file_path)
 	if err != Error.OK:
-		pass
+		Logging.error(err)
 
-func save(section: String, key: String, value: Variant ) -> Error:
+func save(section: String, key: String, value: Variant) -> Error:
 	config.set_value(section, key, value)
 	var status: Error = config.save(file_path)
 	file_saved.emit(status)
